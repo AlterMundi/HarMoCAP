@@ -1,5 +1,7 @@
 # AGENTS.md - HarMoCAP
 
+Leer [NORTE.md](NORTE.md), el mapa de este proyecto, antes de planificar, revisar o dictaminar.
+
 > Documento operativo para todo agente que trabaje en este proyecto.
 
 ## Que es este proyecto
